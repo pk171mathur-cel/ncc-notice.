@@ -1,0 +1,98 @@
+body{
+    margin:0;
+    background:#556b2f;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    color:white;
+}
+
+h1{
+    margin-top:40px;
+}
+
+#nameBox{
+    margin-top:80px;
+}
+
+input{
+    width:250px;
+    padding:12px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.envelope{
+    width:260px;
+    height:170px;
+    margin:80px auto;
+    position:relative;
+    display:none;
+    cursor:pointer;
+}
+
+.body{
+    width:260px;
+    height:150px;
+    background:#d2b48c;
+    position:absolute;
+    bottom:0;
+    border-radius:8px;
+}
+
+.flap{
+    width:0;
+    height:0;
+    border-left:130px solid transparent;
+    border-right:130px solid transparent;
+    border-top:90px solid #c19a6b;
+    position:absolute;
+    top:0;
+    transform-origin:top;
+    transition:1s;
+}
+
+.text{
+    position:absolute;
+    width:100%;
+    top:65px;
+    color:black;
+    font-weight:bold;
+    z-index:2;
+}
+
+.envelope.open .flap{
+    transform:rotateX(180deg);
+}
+
+#notice{
+    display:none;
+    width:80%;
+    max-width:650px;
+    margin:30px auto;
+    background:white;
+    color:black;
+    padding:25px;
+    border-radius:12px;
+    line-height:1.8;
+}
+
+#understoodBtn{
+    margin-top:20px;
+}
+
+#finalMessage{
+    display:none;
+    margin-top:20px;
+    font-size:22px;
+    color:green;
+    font-weight:bold;
+}

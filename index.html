@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCC Urgent Notice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🪖 NCC ARMY WING 🪖</h1>
+
+    <!-- Name Input -->
+    <div id="nameBox">
+        <h2>अपना नाम दर्ज करें</h2>
+        <input type="text" id="cadetName" placeholder="यहाँ नाम लिखें">
+        <br><br>
+        <button onclick="showEnvelope()">आगे बढ़ें</button>
+    </div>
+
+    <!-- Envelope -->
+    <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="body"></div>
+        <div class="text">
+            CLASSIFIED<br>
+            CLICK TO OPEN
+        </div>
+    </div>
+
+    <!-- Notice -->
+    <div id="notice">
+        <p id="message"></p>
+
+        <button id="understoodBtn" onclick="acknowledge()">
+            🫡 आदेश प्राप्त हुआ
+        </button>
+
+        <p id="finalMessage"></p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
